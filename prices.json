@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T21:34:01+00:00",
+ "fetchedAt": "2026-12-01T02:58:00+00:00",
  "quotes": {
   "ES0113900J37": {
    "price": 10.862,
@@ -34,9 +34,9 @@
    "name": "Vanguard FTSE All-World UCITS ETF USD Dis."
   },
   "IE00B3WJKG14": {
-   "price": 41.545,
+   "price": 41.655,
    "date": "2026-11-30",
-   "at": "2026-11-30T18:49:39.060+00:00",
+   "at": "2026-11-30T20:51:48.740+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD Acc."
@@ -50,9 +50,9 @@
    "name": "Vanguard S&P 500 UCITS ETF USD Dis."
   },
   "IE00B4L5Y983": {
-   "price": 128.9,
+   "price": 129.075,
    "date": "2026-11-30",
-   "at": "2026-11-30T20:40:35.100+00:00",
+   "at": "2026-11-30T20:54:15.560+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "iShares Core MSCI World UCITS ETF USD Acc."
@@ -122,58 +122,58 @@
    "name": "Microsoft"
   },
   "ada": {
-   "price": 0.131995,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 0.138805,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:58:00+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "btc": {
-   "price": 53921.585,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 55153.415,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:57:59+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "doge": {
-   "price": 0.05324,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 0.05539,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:58:00+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "eth": {
-   "price": 1503.465,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 1548.425,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:58:00+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "link": {
-   "price": 8.335845,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 8.575065,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:58:00+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "ltc": {
-   "price": 39.688,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 40.4315,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:58:00+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "sol": {
-   "price": 65.17,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 67.485,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:58:00+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "xrp": {
-   "price": 0.8542,
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:34:01+00:00",
+   "price": 0.87345,
+   "date": "2026-12-01",
+   "at": "2026-12-01T02:58:00+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   }
