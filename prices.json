@@ -1,179 +1,179 @@
 {
- "fetchedAt": "2026-12-02T14:02:44+00:00",
+ "fetchedAt": "2026-12-03T10:26:52+00:00",
  "quotes": {
   "ES0113900J37": {
-   "price": 11.056,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:20:06.830+00:00",
+   "price": 10.772,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:02:01.690+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Banco Santander"
   },
   "ES0144580Y14": {
-   "price": 23.53,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:34:39.000+00:00",
+   "price": 23.63,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:11:14.330+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Iberdrola"
   },
   "ES0148396007": {
-   "price": 59.52,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:14:42.140+00:00",
+   "price": 59.26,
+   "date": "2026-12-03",
+   "at": "2026-12-03T08:04:34.830+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Inditex"
   },
   "IE00B3RBWM25": {
-   "price": 164.32,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:46:58.940+00:00",
+   "price": 163.98,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:07:53.710+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Vanguard FTSE All-World UCITS ETF USD Dis."
   },
   "IE00B3WJKG14": {
-   "price": 42.055,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:43:57.820+00:00",
+   "price": 41.725,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:11:29.800+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD Acc."
   },
   "IE00B3XXRP09": {
-   "price": 129.795,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:34:57.020+00:00",
+   "price": 128.925,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:05:27.720+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Vanguard S&P 500 UCITS ETF USD Dis."
   },
   "IE00B4L5Y983": {
-   "price": 130.51,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:46:47.150+00:00",
+   "price": 130.185,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:11:13.220+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "iShares Core MSCI World UCITS ETF USD Acc."
   },
   "IE00B5BMR087": {
-   "price": 738.7,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:45:32.910+00:00",
+   "price": 734.12,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:11:17.900+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "iShares Core S&P 500 UCITS ETF USD Acc."
   },
   "IE00BFMXXD54": {
-   "price": 132.48,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:44:40.030+00:00",
+   "price": 131.65,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:10:49.210+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Vanguard S&P 500 UCITS ETF USD Acc."
   },
   "IE00BK5BQT80": {
-   "price": 170.06,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:47:02.650+00:00",
+   "price": 169.74,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:11:29.090+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Vanguard FTSE All-World UCITS ETF USD Acc."
   },
   "IE00BKM4GZ66": {
-   "price": 45.294,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:45:57.500+00:00",
+   "price": 45.595,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:09:32.500+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF USD Acc."
   },
   "LU0411078552": {
-   "price": 305.4,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:25:32.980+00:00",
+   "price": 301.35,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:05:30.110+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Xtrackers S&P 500 2x Leveraged Daily Swap UCITS ETF 1C USD Acc."
   },
   "NL0010273215": {
-   "price": 1214.2,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:47:30.910+00:00",
+   "price": 1219.2,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:03:13.170+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "ASML"
   },
   "US0378331005": {
-   "price": 325.4,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:44:03.540+00:00",
+   "price": 321.5,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:05:49.910+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Apple"
   },
   "US5949181045": {
-   "price": 440.7,
-   "date": "2026-12-02",
-   "at": "2026-12-02T13:47:00.590+00:00",
+   "price": 434.25,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:11:28.980+00:00",
    "currency": "EUR",
    "source": "onvista · Xetra",
    "name": "Microsoft"
   },
   "ada": {
-   "price": 0.13734,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:43+00:00",
+   "price": 0.127105,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:51+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "btc": {
-   "price": 55112.47,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:43+00:00",
+   "price": 49450.66,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:51+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "doge": {
-   "price": 0.054735,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:44+00:00",
+   "price": 0.050215,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:52+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "eth": {
-   "price": 1546.295,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:43+00:00",
+   "price": 1416.395,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:51+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "link": {
-   "price": 8.26947,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:43+00:00",
+   "price": 7.76147,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:51+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "ltc": {
-   "price": 39.4555,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:43+00:00",
+   "price": 36.72,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:51+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "sol": {
-   "price": 66.77,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:43+00:00",
+   "price": 60.475,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:51+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "xrp": {
-   "price": 0.8659,
-   "date": "2026-12-02",
-   "at": "2026-12-02T14:02:43+00:00",
+   "price": 0.8193,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:26:51+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   }
