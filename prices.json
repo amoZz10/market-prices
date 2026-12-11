@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T01:45:50+00:00",
+ "fetchedAt": "2026-12-11T06:04:41+00:00",
  "quotes": {
   "ES0113900J37": {
    "price": 10.846,
@@ -122,58 +122,58 @@
    "name": "Microsoft"
   },
   "ada": {
-   "price": 0.116225,
+   "price": 0.11589,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:49+00:00",
+   "at": "2026-12-11T06:04:41+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "btc": {
-   "price": 43755.595,
+   "price": 43223.225,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:49+00:00",
+   "at": "2026-12-11T06:04:40+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "doge": {
-   "price": 0.04396,
+   "price": 0.043745,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:50+00:00",
+   "at": "2026-12-11T06:04:41+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "eth": {
-   "price": 1348.81,
+   "price": 1339.075,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:49+00:00",
+   "at": "2026-12-11T06:04:40+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "link": {
-   "price": 6.734045,
+   "price": 6.541415,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:50+00:00",
+   "at": "2026-12-11T06:04:41+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "ltc": {
-   "price": 33.8935,
+   "price": 33.9735,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:50+00:00",
+   "at": "2026-12-11T06:04:41+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "sol": {
-   "price": 54.1,
+   "price": 53.335,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:49+00:00",
+   "at": "2026-12-11T06:04:41+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "xrp": {
-   "price": 0.726,
+   "price": 0.7242,
    "date": "2026-12-11",
-   "at": "2026-12-11T01:45:49+00:00",
+   "at": "2026-12-11T06:04:41+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   }
