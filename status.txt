@@ -1,18 +1,18 @@
-run: 2026-12-11T01:46:05Z
-version: 1.20261211.146
+run: 2026-12-11T06:04:50Z
+version: 1.20261211.604
 exit: 0
 npm notice name: amozz10-market-prices
-npm notice version: 1.20261211.146
-npm notice filename: amozz10-market-prices-1.20261211.146.tgz
+npm notice version: 1.20261211.604
+npm notice filename: amozz10-market-prices-1.20261211.604.tgz
 npm notice package size: 2.3 kB
 npm notice unpacked size: 10.8 kB
-npm notice shasum: 64f890e6eeec4e8b9fdb3c5208bf0581fbfde657
-npm notice integrity: sha512-4b8qlEddE5+ot[...]feha1oE9Zk9rA==
+npm notice shasum: 02a07eaf7b91887b28f2a668f9a71ab2a68dde81
+npm notice integrity: sha512-DXgtQN/rjQwH/[...]d5yTNptuN1L8g==
 npm notice total files: 4
 npm notice
 npm notice npm tokens that bypass 2FA are being restricted for account changes and direct publishing. Learn how to prepare: https://gh.io/npm-gat-bypass2fa-deprecation
 npm notice Publishing to https://registry.npmjs.org/ with tag latest and public access
 npm notice publish Signed provenance statement with source and build information from GitHub Actions
-npm notice publish Provenance statement published to transparency log: https://search.sigstore.dev/?logIndex=4339563039
+npm notice publish Provenance statement published to transparency log: https://search.sigstore.dev/?logIndex=4342282759
 npm notice Your package is being processed and may take a few minutes to become available.
-+ amozz10-market-prices@1.20261211.146
++ amozz10-market-prices@1.20261211.604
