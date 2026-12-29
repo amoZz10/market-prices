@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T22:52:57+00:00",
+ "fetchedAt": "2026-12-29T00:43:19+00:00",
  "quotes": {
   "ES0113900J37": {
    "price": 10.846,
@@ -122,58 +122,58 @@
    "name": "Microsoft"
   },
   "ada": {
-   "price": 0.11508,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 0.11533,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:18+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "btc": {
-   "price": 45630.01,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 45849.76,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:18+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "doge": {
-   "price": 0.04412,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 0.04437,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:19+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "eth": {
-   "price": 1462.43,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 1471.52,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:18+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "link": {
-   "price": 6.99239,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 7.04723,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:18+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "ltc": {
-   "price": 37.178,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 37.176,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:18+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "sol": {
-   "price": 55.78,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 56.09,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:18+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   },
   "xrp": {
-   "price": 0.7205,
-   "date": "2026-12-28",
-   "at": "2026-12-28T22:52:57+00:00",
+   "price": 0.7214,
+   "date": "2026-12-29",
+   "at": "2026-12-29T00:43:18+00:00",
    "currency": "EUR",
    "source": "Coinbase spot price"
   }
